@@ -10,5 +10,23 @@
     "description": "İkinci haber açıklaması.",
     "date": "2026-12-05",
     "tag": "Duyuru"
+  },
+  {
+    "title": "3 haber",
+    "description": "3 haber açıklaması.",
+    "date": "2026-12-05",
+    "tag": "Duyuru"
+  },
+  {
+    "title": "4 haber",
+    "description": "4 haber açıklaması.",
+    "date": "2026-12-05",
+    "tag": "Duyuru"
+  },
+  {
+    "title": "5 haber",
+    "description": "5 haber açıklaması.",
+    "date": "2026-12-05",
+    "tag": "Duyuru"
   }
 ]
