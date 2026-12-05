@@ -1,7 +1,13 @@
 [
   {
-    "title": "Mythoria Client yayında",
-    "description": "İlk Client sürümü kullanıma açıldı.",
+    "title": "Yeni haber başlığı",
+    "description": "Haber açıklaması burada.",
+    "date": "2026-12-06",
+    "tag": "Güncelleme"
+  },
+  {
+    "title": "İkinci haber",
+    "description": "İkinci haber açıklaması.",
     "date": "2026-12-05",
     "tag": "Duyuru"
   }
